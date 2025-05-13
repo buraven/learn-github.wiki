@@ -1,0 +1,1 @@
+informações sobre a arquitetura do projeto
